@@ -2,7 +2,7 @@
 <html lang="en-IN" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="description" content="Lord Krishna International School, Ramghat Road, Atrauli, Aligarh — CBSE English-medium education, smart classrooms, safe GPS transport and holistic development. Admissions open for Session 2027-28." />
   <meta name="theme-color" content="#1d3b73" />
   <title>Lord Krishna International School | Ramghat Road, Atrauli, Aligarh</title>
@@ -39,9 +39,9 @@
 
     html {
       scroll-padding-top: 150px;
-      overflow-y: scroll;
+      overflow-y: auto;
       overflow-x: hidden;
-      scrollbar-gutter: stable;
+      touch-action: pan-x pan-y;
     }
 
     /* Super white clean background */
@@ -49,6 +49,7 @@
       background-color: #ffffff;
       color: #1f2937;
       overflow-x: hidden;
+      touch-action: pan-x pan-y;
       -webkit-user-select: none;
       -moz-user-select: none;
       -ms-user-select: none;
@@ -667,7 +668,7 @@
             <div class="text-[7px] sm:text-xs font-bold text-gray-600 mt-0.5 leading-tight">Happy Students</div>
           </div>
           <div class="bg-cream rounded-lg sm:rounded-xl border border-amber-200/70 p-1.5 sm:p-4 text-center">
-            <div class="text-sm sm:text-2xl font-extrabold text-[#0d9488] leading-tight">25+</div>
+            <div class="text-sm sm:text-2xl font-extrabold text-[#0d9488] leading-tight">35+</div>
             <div class="text-[7px] sm:text-xs font-bold text-gray-600 mt-0.5 leading-tight">Qualified Teachers</div>
           </div>
           <div class="bg-cream rounded-lg sm:rounded-xl border border-amber-200/70 p-1.5 sm:p-4 text-center">
@@ -1337,33 +1338,40 @@
           <i data-lucide="chevron-right" class="w-5 h-5"></i>
         </button>
       </div>
-      <div class="bg-gray-100 border-t border-gray-300 px-5 py-2.5 text-xs font-semibold text-gray-800" id="galleryCaption"></div>
-      <div id="galleryThumbStrip" class="bg-white border-t border-gray-200 px-4 py-3 flex gap-2 overflow-x-auto"></div>
+      <div id="galleryCaption" class="bg-gray-100 border-t border-gray-300 px-5 py-2.5 text-xs font-semibold text-gray-800"></div>
+      <div id="galleryThumbStrip" class="bg-white border-t border-gray-200 px-4 py-2.5 flex items-center gap-2 overflow-x-auto"></div>
     </div>
   </div>
 
-  <!-- Trending Mouse Follower Circle -->
-  <div id="cursorFollower" aria-hidden="true"></div>
-
-  <!-- Floating Social Media Stack (Top 4: B&W, Bottom 5th: Real WhatsApp Logo — All Same Size) -->
+  <!-- Floating Social Media Drawer (Sleek Toggleable Glass Drawer + Permanent WhatsApp Logo) -->
   <div class="fixed bottom-4 right-3 sm:bottom-5 sm:right-5 z-50 flex flex-col items-center gap-2">
-    <!-- 1. Facebook -->
-    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/95 hover:bg-gray-900 text-gray-900 hover:text-white border border-gray-300 shadow-md flex items-center justify-center transition">
-      <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
-    </a>
-    <!-- 2. Instagram -->
-    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/95 hover:bg-gray-900 text-gray-900 hover:text-white border border-gray-300 shadow-md flex items-center justify-center transition">
-      <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-    </a>
-    <!-- 3. X (Twitter) -->
-    <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X Twitter" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/95 hover:bg-gray-900 text-gray-900 hover:text-white border border-gray-300 shadow-md flex items-center justify-center transition">
-      <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-    </a>
-    <!-- 4. YouTube -->
-    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white/95 hover:bg-gray-900 text-gray-900 hover:text-white border border-gray-300 shadow-md flex items-center justify-center transition">
-      <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-    </a>
-    <!-- 5. Actual WhatsApp Logo -->
+    <!-- Collapsible Drawer Panel (Hidden by default, opens smoothly above toggle) -->
+    <div id="socialDrawerItems" class="hidden flex-col items-center gap-2 p-1.5 rounded-full bg-white/85 backdrop-blur-lg border border-gray-200/90 shadow-xl transition-all duration-300">
+      <!-- 1. Facebook -->
+      <a href="https://www.facebook.com/lordkrishnainternationalschool/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white hover:bg-[#1877F2] text-gray-800 hover:text-white border border-gray-200 shadow-sm flex items-center justify-center transition">
+        <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+      </a>
+      <!-- 2. Instagram -->
+      <a href="https://www.instagram.com/lkisatrauli" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white hover:bg-[#E4405F] text-gray-800 hover:text-white border border-gray-200 shadow-sm flex items-center justify-center transition">
+        <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </a>
+      <!-- 3. X (Twitter) -->
+      <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X Twitter" title="X (Twitter)" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white hover:bg-gray-900 text-gray-800 hover:text-white border border-gray-200 shadow-sm flex items-center justify-center transition">
+        <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <!-- 4. YouTube -->
+      <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white hover:bg-[#FF0000] text-gray-800 hover:text-white border border-gray-200 shadow-sm flex items-center justify-center transition">
+        <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      </a>
+    </div>
+
+    <!-- Drawer Toggle Button -->
+    <button id="socialDrawerToggle" type="button" onclick="toggleSocialDrawer()" aria-label="Toggle Social Media Links" title="Social Media Links" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#1d3b73] hover:bg-[#b91c22] text-white border border-white/40 shadow-lg flex items-center justify-center transition">
+      <i id="socialDrawerIconOpen" data-lucide="share-2" class="w-4 h-4"></i>
+      <i id="socialDrawerIconClose" data-lucide="x" class="w-4 h-4 hidden"></i>
+    </button>
+
+    <!-- 5. Actual WhatsApp Logo (Always Visible) -->
     <a href="https://wa.me/919193431204?text=Hello%2C%20I%20would%20like%20information%20about%20Admissions%20at%20Lord%20Krishna%20International%20School." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="float-cta w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#25D366] hover:bg-[#1ebe57] text-white shadow-lg flex items-center justify-center transition">
       <svg viewBox="0 0 24 24" class="w-5 h-5 fill-current" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.29 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/></svg>
     </a>
@@ -1449,8 +1457,8 @@
             <div class="pt-2 border-t border-white/15">
               <div class="text-[8px] sm:text-[10px] font-bold uppercase tracking-wider text-blue-200 mb-1.5">Get in touch with us</div>
               <div class="flex flex-wrap items-center gap-2 text-white">
-                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="hover:text-[#f2b705] transition"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-current"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="hover:text-[#f2b705] transition"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-current"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                <a href="https://www.facebook.com/lordkrishnainternationalschool/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="hover:text-[#f2b705] transition"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-current"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
+                <a href="https://www.instagram.com/lkisatrauli" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="hover:text-[#f2b705] transition"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-current"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
                 <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X Twitter" class="hover:text-[#f2b705] transition"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-current"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
                 <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="hover:text-[#f2b705] transition"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-current"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
                 <a href="https://wa.me/919193431204" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="hover:text-[#25D366] transition"><svg viewBox="0 0 24 24" class="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-current"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.12.58.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.29 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/></svg></a>
@@ -1473,7 +1481,7 @@
   <!-- SLIM FULL-WIDTH BLACK VERSION BAR -->
   <div class="w-full bg-black text-gray-400 text-[8px] sm:text-[11px] py-1 px-0">
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 flex justify-center sm:justify-end">
-      <span>Version v20.6 | Updated on: 30 Dec 2026</span>
+      <span>Version v20.7 | Updated on: 30 Dec 2026</span>
     </div>
   </div>
 
@@ -1525,22 +1533,37 @@
       iconClose.classList.toggle('hidden', !isClosed);
     }
 
+    function toggleSocialDrawer() {
+      const drawer = document.getElementById('socialDrawerItems');
+      const iconOpen = document.getElementById('socialDrawerIconOpen');
+      const iconClose = document.getElementById('socialDrawerIconClose');
+      if (!drawer) return;
+      const isHidden = drawer.classList.contains('hidden');
+      drawer.classList.toggle('hidden', !isHidden);
+      drawer.classList.toggle('flex', isHidden);
+      if (iconOpen) iconOpen.classList.toggle('hidden', isHidden);
+      if (iconClose) iconClose.classList.toggle('hidden', !isHidden);
+    }
+
     // Hero Slider
     let currentSlide = 0;
-    const slides = document.querySelectorAll('.hero-slide');
-    const dots = document.querySelectorAll('.hero-dot');
-
     function renderSlide(index) {
+      const slides = document.querySelectorAll('.hero-slide');
+      const dots = document.querySelectorAll('.hero-dot');
       if (!slides.length) return;
       currentSlide = (index + slides.length) % slides.length;
       slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
       dots.forEach((d, i) => {
-        d.classList.toggle('bg-[#f2b705]', i === currentSlide);
-        d.classList.toggle('w-6', i === currentSlide);
-        d.classList.toggle('bg-white/60', i !== currentSlide);
-        d.classList.toggle('w-2.5', i !== currentSlide);
+        if (i === currentSlide) {
+          d.classList.remove('w-2.5', 'bg-white/60');
+          d.classList.add('w-6', 'bg-[#f2b705]');
+        } else {
+          d.classList.remove('w-6', 'bg-[#f2b705]');
+          d.classList.add('w-2.5', 'bg-white/60');
+        }
       });
     }
+
     function changeSlide(step) { renderSlide(currentSlide + step); }
     function goToSlide(index) { renderSlide(index); }
     setInterval(() => changeSlide(1), 5000);
@@ -1946,7 +1969,21 @@
       ) {
         e.preventDefault();
       }
+      // Block Ctrl/Cmd + Plus, Minus, Zero zoom shortcuts
+      if ((e.ctrlKey || e.metaKey) && ['+', '-', '=', '0'].includes(e.key)) {
+        e.preventDefault();
+      }
     });
+
+    // Disable mouse wheel zoom (Ctrl/Cmd + Scroll)
+    document.addEventListener('wheel', (e) => {
+      if (e.ctrlKey || e.metaKey) e.preventDefault();
+    }, { passive: false });
+
+    // Disable pinch zoom on touch devices (iOS / Android)
+    document.addEventListener('gesturestart', (e) => e.preventDefault());
+    document.addEventListener('gesturechange', (e) => e.preventDefault());
+    document.addEventListener('gestureend', (e) => e.preventDefault());
   </script>
 </body>
 </html>
